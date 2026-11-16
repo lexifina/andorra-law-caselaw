@@ -1,0 +1,22 @@
+Aute del Tribunal Constitucional del 16-11-2026 relatiu a la causa 2026-87-RE.
+Causa 2026-87-RE
+(Sos Mallada i Royo Sanz c/ Crèdit Andorrà, SA)
+Número de registre 549-2026. Recurs d’empara
+Aute del 16 de novembre del 2026
+En nom del Poble Andorrà;
+El Tribunal Constitucional;
+Atès l’escrit presentat i registrat al Tribunal Constitucional, el 27 d’octubre del 2026, per la representació processal del Sr. Vicente Sos Mallada i de la Sra. M. del Carmen Royo Sanz, mitjançant el qual interposa un recurs d’empara contra la sentència del 9 d’octubre del 2026, dictada per la Sala Civil del Tribunal Superior de Justícia, per una presumpta vulneració dels drets a la jurisdicció, a obtenir una decisió fonamentada en Dret i a un procés degut davant un tribunal imparcial, en els seus vessants dels drets a la defensa, a la contradicció, a la igualtat d’armes i a utilitzar els mitjans de prova pertinents, reconeguts a l’article 10 de la Constitució, i, atès que demana al Tribunal Constitucional que atorgui l’empara sol·licitada, que declari la vulneració dels drets esmentats i, amb caràcter principal, que declari la nul·litat absoluta de la sentència dictada per la Sala Civil, així com de totes les decisions i actuacions afectades per la vulneració, amb retroacció de les actuacions al moment processal de proposició de prova, a fi que es requereixi de forma efectiva a la societat Crèdit Andorrà, SA per a l’aportació íntegra de la documentació admesa, en particular els estats financers i els informes anuals i semestrals dels fons litigiosos, amb la seva traducció a la llengua oficial, i es permeti a aquesta part elaborar el corresponent informe pericial financer i se celebri un nou judici oral amb pràctica de la prova testifical amb plenes garanties de contradicció i d’incomunicació dels testimonis, d’acord amb els articles 177.2 i 206.2 del Codi de procediment civil; amb caràcter subsidiari, i cas que no s’acordi l’anterior retroacció en tota la seva extensió, que declari la nul·litat de la sentència impugnada, que ordeni a la Sala Civil del Tribunal Superior de Justícia que dicti una nova resolució respectuosa amb els drets fonamentals vulnerats, extraient les conseqüències jurídiques procedents de l’incompliment per l’entitat bancària del requeriment documental, i que valori la prova testifical afectada amb la deguda exclusió o depreciació del seu valor probatori. Així mateix, sol·licita que es declari que la lesió ha causat als recurrents perjudicis materials i morals materialment irreparables mitjançant la sola retroacció, incloses les despeses de defensa, de representació i de traducció, que determini el tipus de responsabilitat en què s’ha incorregut, inclosa la de l’Estat pel funcionament anormal de l’Administració de Justícia, perquè la corresponent indemnització es pugui exigir davant la jurisdicció ordinària, i, que es deixi sense efecte la condemna en costes imposada als recurrents en ambdues instàncies.
+Altrament, sol·licita la suspensió dels efectes de la sentència impugnada, en particular, la condemna en costes i que s’imposi les costes d’aquest procediment a qui s’hi oposi temeràriament;
+Vista la Constitució, especialment, els articles 10, 41.2, 98 c) i 102;
+Vista la Llei qualificada del Tribunal Constitucional, especialment, el títol IV, capítols primer i sisè;
+Considerant que el recurs d’empara ha estat formulat i presentat amb les condicions fixades per la Constitució i per l’article 36 de la Llei qualificada del Tribunal Constitucional;
+Escoltat l’informe del magistrat ponent, Sr. Joan Manel Abril Campoy;
+Decideix:
+1. Admetre a tràmit, sense efectes suspensius, el recurs d’empara 2026-87-RE interposat per la representació processal del Sr. Vicente Sos Mallada i de la Sra. M. del Carmen Royo Sanz contra la sentència del 9 d’octubre del 2026, dictada per la Sala Civil del Tribunal Superior de Justícia.
+2. Notificar aquest aute a la representació processal dels recurrents, a la representació processal de Crèdit Andorrà, SA, a la Secció Civil 1 de la Batllia, a la Sala Civil del Tribunal Superior de Justícia i al Ministeri Fiscal.
+3. Publicar aquest aute, d’acord amb allò que disposa l’article 5 de la Llei qualificada del Tribunal Constitucional, al Butlletí Oficial del Principat d’Andorra.
+Acordat a Andorra la Vella, el 16 de novembre del 2026.
+Pere Pastor Vilanova Víctor Torre de Silva López de Letona
+President Vicepresident
+Jean-Yves Caullet Joan Manel Abril Campoy
+Magistrat Magistrat
