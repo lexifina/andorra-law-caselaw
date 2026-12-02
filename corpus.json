@@ -1,0 +1,11 @@
+{
+  "path": "andorra/national/caselaw",
+  "name": "Case law: andorra-law-caselaw",
+  "language": "ca",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "ad/national/caselaw",
+  "coverage": "2,384 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
